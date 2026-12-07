@@ -10,7 +10,7 @@ Installs as a plugin for **Cursor**, **Claude Code**, and **Codex**.
 ./scripts/install-local.sh
 ```
 
-Host-by-host steps: [INSTALL.md](INSTALL.md).
+Or from GitHub: [knuppone/lean-mode](https://github.com/knuppone/lean-mode). Host-by-host steps: [INSTALL.md](INSTALL.md).
 
 ```text
 lean-mode fix the retry so a timed-out job cannot run twice

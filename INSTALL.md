@@ -43,10 +43,10 @@ claude plugin marketplace add /absolute/path/to/this/repo
 claude plugin install lean@lean --scope user
 ```
 
-After you push to GitHub:
+From GitHub:
 
 ```text
-/plugin marketplace add your-user/your-lean-repo
+/plugin marketplace add knuppone/lean-mode
 /plugin install lean@lean
 ```
 
@@ -61,14 +61,12 @@ codex plugin add lean@lean
 
 In a Codex session, open `/plugins`, trust the marketplace if asked, and install `lean`. Skills live under the plugin namespace (for example `$lean:lean-mode`).
 
-After GitHub:
+From GitHub:
 
 ```bash
-codex plugin marketplace add https://github.com/your-user/your-lean-repo
+codex plugin marketplace add knuppone/lean-mode
 codex plugin add lean@lean
 ```
-
-Update `.agents/plugins/marketplace.json` so the plugin `source` uses your GitHub URL instead of `"local"` when you publish.
 
 ## Skills CLI (any host)
 
@@ -76,10 +74,10 @@ Update `.agents/plugins/marketplace.json` so the plugin `source` uses your GitHu
 npx skills add /absolute/path/to/this/repo
 ```
 
-Or after GitHub:
+Or from GitHub:
 
 ```bash
-npx skills add your-user/your-lean-repo
+npx skills add knuppone/lean-mode
 ```
 
 That copies skills only. Keep `AGENTS.md` (or the plugin install) for always-on rules.

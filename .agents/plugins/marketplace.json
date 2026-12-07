@@ -7,8 +7,9 @@
     {
       "name": "lean",
       "source": {
-        "source": "local",
-        "path": "."
+        "source": "url",
+        "url": "https://github.com/knuppone/lean-mode.git",
+        "ref": "main"
       },
       "policy": {
         "installation": "AVAILABLE",

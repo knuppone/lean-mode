@@ -4,8 +4,11 @@
   "version": "0.1.0",
   "description": "Smallest complete change. Proof on the real artifact. Plain talk. A PR only when asked.",
   "author": {
-    "name": "Knuppone"
+    "name": "Knuppone",
+    "url": "https://github.com/knuppone"
   },
+  "homepage": "https://github.com/knuppone/lean-mode",
+  "repository": "https://github.com/knuppone/lean-mode",
   "license": "MIT",
   "keywords": [
     "lean",

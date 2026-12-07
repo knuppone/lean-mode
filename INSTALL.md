@@ -23,9 +23,14 @@ ln -sfn /absolute/path/to/this/repo ~/.cursor/plugins/local/lean
 
 Reload Cursor. Skills show as `/lean-mode`, `/bro`, `/why`, `/blast-radius`, `/deslop`, `/interrogate`. Always-on rules come from `rules/lean.mdc`.
 
-### After you push to GitHub
+### From GitHub
 
-Add the repo as a marketplace (Customize → Plugins / marketplaces), or keep using the local link above.
+```bash
+git clone https://github.com/knuppone/lean-mode.git
+ln -sfn "$(pwd)/lean-mode" ~/.cursor/plugins/local/lean
+```
+
+Or add [knuppone/lean-mode](https://github.com/knuppone/lean-mode) as a marketplace under Customize → Plugins.
 
 ## Claude Code
 

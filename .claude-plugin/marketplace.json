@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lean",
+  "description": "Lean engineering mode for AI agents. Smallest complete change, proven on the real thing.",
+  "owner": {
+    "name": "Knuppone"
+  },
+  "plugins": [
+    {
+      "name": "lean",
+      "description": "Smallest complete change. Proof on the real artifact. Plain talk. A PR only when asked.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

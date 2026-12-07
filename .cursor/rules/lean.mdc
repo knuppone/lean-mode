@@ -1,0 +1,8 @@
+---
+description: Load Lean always-on rules from AGENTS.md
+alwaysApply: true
+---
+
+# Lean
+
+Read and follow the repository root `AGENTS.md` for every reply and every task in this workspace. When a step names a skill under `skills/`, read that skill's `SKILL.md` and follow it.

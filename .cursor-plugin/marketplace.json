@@ -1,0 +1,13 @@
+{
+  "name": "lean",
+  "owner": {
+    "name": "Knuppone"
+  },
+  "plugins": [
+    {
+      "name": "lean",
+      "source": "./",
+      "description": "Smallest complete change. Proof on the real artifact. Plain talk."
+    }
+  ]
+}

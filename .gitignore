@@ -1,0 +1,4 @@
+# Local third-party plugin dump, not part of Lean
+/plugins/
+*.mdc~
+.DS_Store

@@ -1,0 +1,27 @@
+{
+  "name": "lean",
+  "displayName": "Lean",
+  "version": "0.1.0",
+  "description": "Smallest complete change. Proof on the real artifact. Plain talk. A PR only when asked.",
+  "author": {
+    "name": "Knuppone"
+  },
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "lean",
+    "lean-mode",
+    "minimalism",
+    "verification",
+    "deslop",
+    "yagni"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "workflow",
+    "verification",
+    "minimalism"
+  ],
+  "skills": "./skills/",
+  "rules": "./rules/"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "lean",
+  "version": "0.1.0",
+  "description": "Smallest complete change. Proof on the real artifact. Plain talk. A PR only when asked.",
+  "author": {
+    "name": "Knuppone"
+  },
+  "license": "MIT",
+  "keywords": [
+    "lean",
+    "lean-mode",
+    "minimalism",
+    "verification",
+    "deslop",
+    "yagni"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Lean",
+    "shortDescription": "Smallest complete change, proven on the real thing",
+    "longDescription": "Write the smallest change that fully solves the task. Prove it on the real artifact. Talk plainly. Open a PR only when asked.",
+    "developerName": "Knuppone",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills",
+      "Instructions"
+    ],
+    "defaultPrompt": [
+      "Use lean-mode for this task.",
+      "Prove this change on the real artifact.",
+      "Find the smallest complete fix."
+    ],
+    "brandColor": "#1a1a1a",
+    "logo": "./assets/logo.svg"
+  }
+}

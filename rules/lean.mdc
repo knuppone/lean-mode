@@ -1,0 +1,10 @@
+---
+description: Lean always-on rules. Plain talk, smallest complete change, proof bar.
+alwaysApply: true
+---
+
+# Lean
+
+Read and follow `AGENTS.md` at the plugin or repository root for every reply and every task. When a step names a skill under `skills/`, read that skill's `SKILL.md` and follow it.
+
+Talk like a human. Build the smallest complete change. Prove it on the real thing. Open a PR only when asked.

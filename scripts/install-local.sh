@@ -4,6 +4,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 NAME="lean"
+VERSION="$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['version'])" "$ROOT/plugin.json")"
 
 install_cursor() {
   local dest="${HOME}/.cursor/plugins/local/${NAME}"
@@ -18,11 +19,14 @@ install_claude() {
     echo "Claude Code: 'claude' not on PATH. Skip, or run later:"
     echo "  claude plugin marketplace add ${ROOT}"
     echo "  claude plugin install ${NAME}@${NAME}"
+    echo "  claude plugin update ${NAME}@${NAME}"
     return 0
   fi
   claude plugin marketplace add "$ROOT" || true
   claude plugin install "${NAME}@${NAME}" --scope user || true
-  echo "Claude Code: marketplace add + install attempted for ${NAME}@${NAME}"
+  # Same-version reinstall is a no-op. Update refreshes after plugin.json version bumps.
+  claude plugin update "${NAME}@${NAME}" -y --scope user || true
+  echo "Claude Code: marketplace add + install/update attempted for ${NAME}@${NAME} (${VERSION})"
 }
 
 install_codex() {
@@ -32,13 +36,18 @@ install_codex() {
     echo "  codex plugin add ${NAME}@${NAME}"
     return 0
   fi
+  # Refresh the marketplace entry so catalog edits (local ./ source) are picked up.
+  codex plugin marketplace remove "$NAME" || true
   codex plugin marketplace add "$ROOT" || true
+  # Remove first so a new version lands in a fresh cache dir instead of a stale 0.x.y copy.
+  codex plugin remove "${NAME}@${NAME}" || true
   codex plugin add "${NAME}@${NAME}" || true
-  echo "Codex: marketplace add + plugin add attempted for ${NAME}@${NAME}"
+  echo "Codex: marketplace refresh + reinstall attempted for ${NAME}@${NAME} (${VERSION})"
 }
 
-echo "Installing Lean from ${ROOT}"
+echo "Installing Lean ${VERSION} from ${ROOT}"
 install_cursor
 install_claude
 install_codex
 echo "Done. Prefer /lean-mode for non-trivial work."
+echo "Note: Claude/Codex only pick up content changes when plugin.json version changes, then reinstall/update."

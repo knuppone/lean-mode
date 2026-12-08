@@ -12,6 +12,8 @@ From this checkout:
 
 That links the repo into Cursor's local plugins folder and tries Claude Code / Codex marketplace install when those CLIs are on your PATH.
 
+Cursor reads the linked checkout live. Claude Code and Codex copy into a versioned cache under `~/.claude/plugins/cache` / `~/.codex/plugins/cache`. Bump `version` in `plugin.json` (and the host plugin manifests) before reinstalling, or those hosts keep the old copy. The install script runs Claude `update` and Codex remove+add after a bump. Codex reads the plugin from the marketplace checkout itself (`.agents/plugins/marketplace.json` uses a local `./` source), not from a pinned GitHub URL.
+
 ## Cursor
 
 ### Local (this machine)

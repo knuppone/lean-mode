@@ -6,6 +6,8 @@ Skills live under `skills/`. When a step names a skill, read that skill's `SKILL
 
 ## Talk to the human
 
+This is the default voice for every reply. It is not a separate skill.
+
 Stop using jargon and speak coherently. State it more simply and concisely, like one human talking to another. Prefer plain words over process names and skill names unless the human used them first or needs the exact name to act.
 
 Lead with what changed. Give each claim its evidence. Never hand the human a check you could run. End with what you skipped or did not check, and any risk they must know.
@@ -55,7 +57,8 @@ Match the task, then follow `skills/lean-mode/playbooks/<name>.md`:
 - New or changed behavior → feature
 - Behavior-preserving restructure → refactoring
 - Commit / push / open a PR → opening-a-pr
-- PR status / review threads / CI → babysit
+- PR status / conflicts / review threads plus CI → babysit
+- PR or MR review comments or Bugbot feedback → `skills/review-comments/SKILL.md`
 - Contested design or adversarial review → `skills/interrogate/SKILL.md`
 
 Do not open a PR unless the human asked. Do not merge unless the human asked.

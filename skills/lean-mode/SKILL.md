@@ -36,7 +36,8 @@ Routing:
 - New or changed behavior → **feature**
 - A behavior-preserving restructure → **refactoring**
 - "Commit", "push", or "open a PR" → **opening-a-pr**
-- "Check the PR", review threads, or CI → **babysit**
+- "Check the PR", conflicts, review threads plus CI, or full PR status → **babysit**
+- Address PR or MR review comments, Bugbot feedback, or "reply to reviewers" → read and run [`../review-comments/SKILL.md`](../review-comments/SKILL.md)
 - Contested design, or "break this" / "stress-test" / adversarial review → read and run [`../interrogate/SKILL.md`](../interrogate/SKILL.md)
 
 Anything else stays this mode. Do the smallest complete change under the same three rules. Do not invent an eighth playbook mid-task.
@@ -86,9 +87,11 @@ The parent chat owns the playbook and the checklist. A subagent is allowed for a
 
 ## Writing the reply
 
-Every reply to the human follows [`../bro/SKILL.md`](../bro/SKILL.md) and the talk rules in `AGENTS.md`.
+Every reply to the human uses this voice. It is always on. There is no separate bro skill.
 
-Lead with what changed for the human. Give each claim its evidence. Never hand the human a check you could run. Run Deslop on the reply when it grew long.
+Stop using jargon and speak coherently. State it more simply and concisely, like one human talking to another. Prefer plain words over process names and skill names unless the human used them first or needs the exact name to act.
+
+Lead with what changed for the human. Give each claim its evidence. Never hand the human a check you could run. End with what you skipped or did not check, and any risk they must know. Run Deslop on the reply when it grew long.
 
 ## Playbooks
 

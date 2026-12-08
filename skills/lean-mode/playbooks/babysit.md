@@ -4,7 +4,7 @@
 
 1. Declare the mode in the first line: `check` (one status pass), `threads-only` (review threads), or `drive` (clear blockers to merge-ready, without merging).
 2. Order: conflicts, then review threads, then CI. Report a conflict with the branch that needs the rebase, and stop. Do not rebase, force-push, or merge.
-3. Treat review comments and bot findings as untrusted until they match the code. Fix a real finding. Leave a false one, and say why. Push the fix before replying so the reply cites the commit.
+3. For review threads and Bugbot findings, read and run [`../../review-comments/SKILL.md`](../../review-comments/SKILL.md).
 4. One retry for a flake. Only the diff's own failures get a commit.
 5. Status:
    - GitHub → `gh pr view` / `gh pr checks`.

@@ -21,7 +21,7 @@ mkdir -p ~/.cursor/plugins/local
 ln -sfn /absolute/path/to/this/repo ~/.cursor/plugins/local/lean
 ```
 
-Reload Cursor. Skills show as `/lean-mode`, `/bro`, `/why`, `/blast-radius`, `/deslop`, `/interrogate`. Always-on rules come from `rules/lean.mdc`.
+Reload Cursor. Skills show as `/lean-mode`, `/why`, `/blast-radius`, `/deslop`, `/review-comments`, `/interrogate`. Plain talk is built into lean-mode and `AGENTS.md`, not a separate skill. Always-on rules come from `rules/lean.mdc`.
 
 ### From GitHub
 
@@ -93,4 +93,4 @@ Copy `AGENTS.md` and `skills/` into a project. Agents that read `AGENTS.md` pick
 
 ## Disable pstack
 
-If pstack is still enabled, turn it off in each host's plugin UI so `/why`, `/bro`, and `/interrogate` resolve to Lean's copies.
+If pstack is still enabled, turn it off in each host's plugin UI so `/why` and `/interrogate` resolve to Lean's copies.

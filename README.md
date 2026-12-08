@@ -21,11 +21,11 @@ lean-mode fix the retry so a timed-out job cannot run twice
 | Piece | Role |
 |---|---|
 | [AGENTS.md](AGENTS.md) | Always-on rules. Plain talk, ladder, proof bar, routing. |
-| [skills/lean-mode](skills/lean-mode/SKILL.md) | Router plus six playbooks. |
-| [skills/bro](skills/bro/SKILL.md) | Restate the last message in plain words. |
+| [skills/lean-mode](skills/lean-mode/SKILL.md) | Router plus six playbooks. Plain talk is built in. |
 | [skills/why](skills/why/SKILL.md) | Answer from commits and PR discussion. |
 | [skills/blast-radius](skills/blast-radius/SKILL.md) | Prove the one fact that makes a change safe. |
 | [skills/deslop](skills/deslop/SKILL.md) | Strip comment and prose slop. |
+| [skills/review-comments](skills/review-comments/SKILL.md) | Verify Bugbot and human PR comments, reply, wait for Bugbot rerun. |
 | [skills/interrogate](skills/interrogate/SKILL.md) | Multi-model break-it review. Verified findings only. |
 
 Optional model list for interrogate: [models.md](models.md).
@@ -39,7 +39,7 @@ Optional model list for interrogate: [models.md](models.md).
 | feature | New or changed behavior |
 | refactoring | Behavior-preserving restructure |
 | opening-a-pr | You asked to commit, push, or open a PR |
-| babysit | PR status, review threads, or CI |
+| babysit | PR status, conflicts, review threads plus CI |
 
 ## Levels
 

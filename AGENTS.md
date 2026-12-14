@@ -57,6 +57,7 @@ Match the task, then follow `skills/lean-mode/playbooks/<name>.md`:
 - New or changed behavior → feature
 - Behavior-preserving restructure → refactoring
 - Commit / push / open a PR → opening-a-pr
+- End-to-end task to reviewed PR, or continue a PR review loop (only when explicitly asked) → task-to-pr
 - PR status / conflicts / review threads plus CI → babysit
 - PR or MR review comments or Bugbot feedback → `skills/review-comments/SKILL.md`
 - Contested design or adversarial review → `skills/interrogate/SKILL.md`

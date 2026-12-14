@@ -4,8 +4,8 @@ description: >-
   Address PR or MR review comments from Bugbot or humans. Verify every claim
   against local code before editing, post short human replies, and wait for
   Bugbot's post-push rerun. Use for /review-comments, review-comments, "address
-  review comments", "reply to Bugbot", or when lean-mode babysit hits review
-  threads.
+  review comments", "reply to Bugbot", or when lean-mode babysit or task-to-pr
+  hits review threads.
 disable-model-invocation: true
 ---
 
@@ -18,7 +18,7 @@ Lean's ladder, proof bar, deslop, and plain-talk voice from `AGENTS.md` and [`..
 ## Fetch and ground locally
 
 1. Accept a PR or MR URL, a number, the current branch's open PR or MR, or a local review file.
-2. Fetch open threads with the host CLI:
+2. Fetch open threads, review bodies, and actionable plain PR or MR comments with the host CLI:
    - GitHub → `gh`
    - GitLab → `gitlab-mr` when available, otherwise `glab`
    - Other hosts → the project's documented PR tool. Say which one you used.
@@ -62,6 +62,8 @@ Content:
 - `fix` replies say what changed and include the short commit SHA.
 - `leave` replies name the concrete `file:line` or the test that disproves or already handles the claim.
 - Pass reply text via `--body-file` or a JSON payload. Never interpolate raw comment text into a shell string.
+- For actionable review bodies or plain PR or MR comments that cannot be resolved, post a PR or MR comment via `--body-file` naming the point and the answer.
+- Resolve threads you fixed and threads from automated reviewers. Leave rejected (`leave`) threads from humans open after replying so the human can respond.
 
 ## Bugbot wait loop
 
@@ -72,6 +74,7 @@ Skip waiting when:
 - Nothing was pushed.
 - Only human comments were handled.
 - An `ask` thread still needs the human.
+- A caller such as `task-to-pr` is already driving review rounds.
 
 Otherwise:
 

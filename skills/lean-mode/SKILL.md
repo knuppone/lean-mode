@@ -36,6 +36,7 @@ Routing:
 - New or changed behavior → **feature**
 - A behavior-preserving restructure → **refactoring**
 - "Commit", "push", or "open a PR" → **opening-a-pr**
+- End-to-end task to reviewed PR, or continue an open PR's review loop (only when explicitly asked) → **task-to-pr**
 - "Check the PR", conflicts, review threads plus CI, or full PR status → **babysit**
 - Address PR or MR review comments, Bugbot feedback, or "reply to reviewers" → read and run [`../review-comments/SKILL.md`](../review-comments/SKILL.md)
 - Contested design, or "break this" / "stress-test" / adversarial review → read and run [`../interrogate/SKILL.md`](../interrogate/SKILL.md)
@@ -83,7 +84,7 @@ Reversible work proceeds without asking. Pause for force-push to a shared branch
 
 ## Subagents
 
-The parent chat owns the playbook and the checklist. A subagent is allowed for a long repro, an independent re-run of a check, or as an interrogate adversary. Kickoff line one is `Read <path-to-this-SKILL.md> before anything else.` Prefer the host's general-purpose subagent type for interrogate adversaries. There is no custom lean subagent type.
+The parent chat owns the playbook and the checklist. A subagent is allowed for a long repro, an independent re-run of a check, a fresh PR reviewer in task-to-pr, or an interrogate adversary. Kickoff line one is `Read <path-to-this-SKILL.md> before anything else.` Prefer the host's general-purpose subagent type for fresh reviewers and interrogate adversaries. There is no custom lean subagent type.
 
 ## Writing the reply
 
@@ -95,4 +96,4 @@ Lead with what changed for the human. Give each claim its evidence. Never hand t
 
 ## Playbooks
 
-Investigation, Bug fix, Feature, Refactoring, Opening a PR, Babysit.
+Investigation, Bug fix, Feature, Refactoring, Opening a PR, Babysit, Task to PR.
